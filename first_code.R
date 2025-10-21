@@ -3,4 +3,4 @@
 #first code
 
 x <- 5
-y <- x^3
+y <- x^2
